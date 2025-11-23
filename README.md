@@ -1,6 +1,6 @@
 # 🎮  Moji Dots
 
-Modern Android puzzle oyunu - Jetpack Compose ve Clean Architecture ile geliştirilmiş renkli nokta bağlama oyunu.
+Kotlin, Jetpack Compose ve Clean Architecture ile geliştirilmiş, ilgili noktaları farklı kombinasyonlarda bağlayarak ilerlenen, modern android puzzle oyunu.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android-green.svg" alt="Platform">
