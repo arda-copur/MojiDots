@@ -23,7 +23,6 @@ MojiDots, aynı renkteki noktaları birleştirerek tahtadan temizlediğiniz bir 
 - **İlerleme Kaydı** - Room veritabanı ile otomatik kayıt
 - **Döngü Algılama** - Döngü oluşturarak aynı renkteki tüm noktaları temizleme
 - **Akıllı Karıştırma** - Hamle kalmadığında otomatik algılama ve karıştırma önerisi
-- **Yıldız Sistemi** - Performansa göre 1-3 yıldız kazanma
 - **Animasyonlu Arayüz** - Akıcı animasyonlar, parçacık efektleri ve premium görsel
 
 ---
@@ -202,10 +201,6 @@ com.example.mojidots/
 
 
 ---
-
-
----
----
 ---
 
 # Moji Dots
@@ -233,7 +228,6 @@ MojiDots is a connect-the-dots puzzle game where players draw paths through matc
 - **Progress Persistence** - Automatic save with Room database
 - **Loop Detection** - Create loops to clear all dots of the same color
 - **Smart Shuffle** - Automatic detection and shuffle when no moves available
-- **Star Rating System** - Earn 1-3 stars based on performance
 - **Animated UI** - Smooth animations, particle effects, and premium visuals
 
 ---
