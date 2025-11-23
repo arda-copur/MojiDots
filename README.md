@@ -1,4 +1,4 @@
-# Moji Dots
+# 🎮  Moji Dots
 
 Modern Android puzzle oyunu - Jetpack Compose ve Clean Architecture ile geliştirilmiş renkli nokta bağlama oyunu.
 
@@ -11,23 +11,23 @@ Modern Android puzzle oyunu - Jetpack Compose ve Clean Architecture ile gelişti
 
 ---
 
-## Hakkında
+## 📖 Hakkında
 
 MojiDots, aynı renkteki noktaları birleştirerek tahtadan temizlediğiniz bir bulmaca oyunudur. Oyun, ilerleyici zorluk sistemi, çoklu görsel temalar, özel nokta mekanikleri ve kalıcı seviye ilerleme takibi içerir.
 
-### Temel Özellikler
+### ✨ Temel Özellikler
 
-- **50+ Benzersiz Seviye** - Her 5 seviyede yeni mekanikler eklenen ilerleyici zorluk
-- **6 Premium Tema** - Space, ModSynth, Desert, Candy, Ocean ve Cyber temaları
-- **Özel Nokta Mekanikleri** - Kilitli, sabitlenmiş, donmuş ve zincirli noktalar
-- **İlerleme Kaydı** - Room veritabanı ile otomatik kayıt
-- **Döngü Algılama** - Döngü oluşturarak aynı renkteki tüm noktaları temizleme
-- **Akıllı Karıştırma** - Hamle kalmadığında otomatik algılama ve karıştırma önerisi
-- **Animasyonlu Arayüz** - Akıcı animasyonlar, parçacık efektleri ve premium görsel
+- 🎯 **50+ Benzersiz Seviye** - Her 5 seviyede yeni mekanikler eklenen ilerleyici zorluk
+- 🎨 **6 Premium Tema** - Space, ModSynth, Desert, Candy, Ocean ve Cyber temaları
+- 🔄 **Özel Nokta Mekanikleri** - Kilitli, sabitlenmiş, donmuş ve zincirli noktalar
+- 💾 **İlerleme Kaydı** - Room veritabanı ile otomatik kayıt
+- 🎪 **Döngü Algılama** - Döngü oluşturarak aynı renkteki tüm noktaları temizleme
+- 🔀 **Akıllı Karıştırma** - Hamle kalmadığında otomatik algılama ve karıştırma önerisi
+- 🎭 **Animasyonlu Arayüz** - Akıcı animasyonlar, parçacık efektleri ve premium görsel
 
 ---
 
-## Ekran Görüntüleri
+## 📸 Ekran Görüntüleri
 
 <p align="center">
   <img src="screenshots/MojiDots_Preview.PNG" alt="MojiDots Preview" width="100%">
@@ -47,7 +47,7 @@ MojiDots, aynı renkteki noktaları birleştirerek tahtadan temizlediğiniz bir 
 
 ---
 
-## Mimari
+## 🏗️ Mimari
 
 MojiDots, **Clean Architecture** prensiplerine uygun olarak üç katmanda geliştirilmiştir:
 
@@ -68,7 +68,7 @@ MojiDots, **Clean Architecture** prensiplerine uygun olarak üç katmanda geliş
 └─────────────────────────────────────┘
 ```
 
-### Proje Yapısı
+### 📁 Proje Yapısı
 
 ```
 com.example.mojidots/
@@ -93,7 +93,7 @@ com.example.mojidots/
         └── presentation/    # Ana menü
 ```
 
-### Design Patterns
+### 🎯 Design Patterns
 
 - **MVVM** - UI ve iş mantığı ayrımı
 - **Repository Pattern** - Veri kaynaklarının soyutlanması
@@ -103,16 +103,16 @@ com.example.mojidots/
 
 ---
 
-## Oyun Mekanikleri
+## 🎮 Oyun Mekanikleri
 
-### Temel Oynanış
+### 🕹️ Temel Oynanış
 
-1. **Noktaları Bağla** - Aynı renkte 3+ bitişik nokta üzerinden yol çiz
-2. **Tahtayı Temizle** - Hamle bitmeden seviye hedeflerini tamamla
-3. **Döngü Oluştur** - Başlangıç noktasına geri bağlanarak o renkteki TÜM noktaları temizle
-4. **Stratejik Planlama** - Özel noktaları ve sınırlı hamleleri akıllıca kullan
+1. 🔒 **Noktaları Bağla** - Aynı renkte 3+ bitişik nokta üzerinden yol çiz
+2. ⚓ **Tahtayı Temizle** - Hamle bitmeden seviye hedeflerini tamamla
+3. ❄️ **Döngü Oluştur** - Başlangıç noktasına geri bağlanarak o renkteki TÜM noktaları temizle
+4. ⛓️ **Stratejik Planlama** - Özel noktaları ve sınırlı hamleleri akıllıca kullan
 
-### Özel Nokta Türleri
+### 🔮 Özel Nokta Türleri
 
 | Tür | Açıklama |
 |-----|----------|
@@ -121,43 +121,43 @@ com.example.mojidots/
 | **Donmuş** | Temizlenmek için birden fazla hamle gerektirir |
 | **Zincirli** | Diğer noktalara bağlı, birlikte temizlenmeli |
 
-### Seviye İlerlemesi
+### 📊 Seviye İlerlemesi
 
-**Seviye 1-5: Öğretici**
+**Seviye 1-5: Öğretici** 🌱
 - 6x6 ızgara, 3-4 renk
 - 20-30 hamle
 - Basit hedefler
 
-**Seviye 6-10: Orta**
+**Seviye 6-10: Orta** 🎯
 - Daha büyük ızgaralar (6x7, 7x7)
 - 4 renk
 - Azalan hamleler (21-25)
 
-**Seviye 11-15: İleri**
+**Seviye 11-15: İleri** 🚀
 - 7x7 ızgara + engeller
 - 5 renk
 - Stratejik engel yerleşimi
 
-**Seviye 16-20: Uzman**
+**Seviye 16-20: Uzman** 💎
 - Kilitli noktalar
 - Daha yüksek hedefler
 - Daha az hamle
 
-**Seviye 21-25: Usta**
+**Seviye 21-25: Usta** 👑
 - Donmuş noktalar
 - 6 renk
 - Karmaşık desenler
 
-**Seviye 26+: Ekstrem**
+**Seviye 26+: Ekstrem** 👑
 - Tüm mekaniklerin karışımı
 - Değişken ızgara boyutları
 - Maksimum zorluk
 
 ---
 
-## Teknoloji Stack
+## 🛠️  Teknoloji Stack
 
-### Temel Teknolojiler
+### 💻  Temel Teknolojiler
 
 - **Kotlin** - %100 Kotlin kod tabanı
 - **Jetpack Compose** - Modern deklaratif UI
@@ -166,7 +166,7 @@ com.example.mojidots/
 - **Room** - Yerel veritabanı
 - **Navigation Compose** - Tip güvenli navigasyon
 
-### Mimari Bileşenler
+### 🏛️ Mimari Bileşenler
 
 - **ViewModel** - UI state yönetimi
 - **StateFlow** - Reaktif state gözlemi
@@ -175,9 +175,9 @@ com.example.mojidots/
 
 ---
 
-## UI/UX Özellikleri
+## 🎨 UI/UX Özellikleri
 
-### Animasyonlar
+### ✨ Animasyonlar
 
 - **Nokta Nabzı** - Noktalarda hafif nefes alma efekti
 - **Bağlantı Çizgileri** - Gradient ile akıcı yol çizimi
@@ -185,14 +185,14 @@ com.example.mojidots/
 - **Yıldız Arkaplanı** - Menüde animasyonlu paralaks yıldızlar
 - **Işıltı Efektleri** - İnteraktif elementlerde dinamik ışıma
 
-### Görsel Geri Bildirim
+### 👆 Görsel Geri Bildirim
 
 - **Dokunsal Geri Bildirim** - Nokta bağlantısında titreşim
 - **Skor Popup** - Hamlelerde animasyonlu skor gösterimi
 - **İlerleme Çubuğu** - Görsel hedef tamamlama takibi
 - **Kombo Sayacı** - Çoklu temizlemeler için seri takibi
 
-### Responsive Tasarım
+### 📱  Responsive Tasarım
 
 - **Uyarlanabilir Izgara** - Farklı ekran boyutlarına ölçeklenir
 - **Dokunma Optimizasyonu** - Kolay oynanış için büyük dokunma alanları
@@ -203,7 +203,7 @@ com.example.mojidots/
 ---
 ---
 
-# Moji Dots
+# 🎮 Moji Dots
 
 A modern Android puzzle game built with Jetpack Compose and Clean Architecture - connect colorful dots and progress through challenging levels.
 
@@ -216,23 +216,23 @@ A modern Android puzzle game built with Jetpack Compose and Clean Architecture -
 
 ---
 
-## About
+## 📖 About
 
 MojiDots is a connect-the-dots puzzle game where players draw paths through matching colored dots to clear them from the board. The game features progressive difficulty, multiple visual themes, special dot mechanics, and persistent level progress tracking.
 
-### Key Features
+### ✨ Key Features
 
-- **50+ Unique Levels** - Progressive difficulty with new mechanics every 5 levels
-- **6 Premium Themes** - Space, ModSynth, Desert, Candy, Ocean, and Cyber themes
-- **Special Dot Mechanics** - Locked, anchored, frozen, and chained dots
-- **Progress Persistence** - Automatic save with Room database
-- **Loop Detection** - Create loops to clear all dots of the same color
-- **Smart Shuffle** - Automatic detection and shuffle when no moves available
-- **Animated UI** - Smooth animations, particle effects, and premium visuals
+- 🎯 **50+ Unique Levels** - Progressive difficulty with new mechanics every 5 levels
+- 🎨 **6 Premium Themes** - Space, ModSynth, Desert, Candy, Ocean, and Cyber themes
+- 🔄 **Special Dot Mechanics** - Locked, anchored, frozen, and chained dots
+- 💾 **Progress Persistence** - Automatic save with Room database
+- 🎪 **Loop Detection** - Create loops to clear all dots of the same color
+- 🔀 **Smart Shuffle** - Automatic detection and shuffle when no moves available
+- 🎭 **Animated UI** - Smooth animations, particle effects, and premium visuals
 
 ---
 
-## Screenshots
+## 📸  Screenshots
 
 <p align="center">
   <img src="screenshots/MojiDots_Preview.PNG" alt="MojiDots Preview" width="100%">
@@ -252,7 +252,7 @@ MojiDots is a connect-the-dots puzzle game where players draw paths through matc
 
 ---
 
-## Architecture
+##  🏗️ Architecture
 
 MojiDots follows **Clean Architecture** principles with three distinct layers:
 
@@ -273,7 +273,7 @@ MojiDots follows **Clean Architecture** principles with three distinct layers:
 └─────────────────────────────────────┘
 ```
 
-### Project Structure
+### 📁 Project Structure
 
 ```
 com.example.mojidots/
@@ -298,7 +298,7 @@ com.example.mojidots/
         └── presentation/    # Main menu
 ```
 
-### Design Patterns
+### 🎯  Design Patterns
 
 - **MVVM** - Separation of UI and business logic
 - **Repository Pattern** - Abstract data sources
@@ -308,61 +308,61 @@ com.example.mojidots/
 
 ---
 
-## Game Mechanics
+## 🎮 Game Mechanics
 
-### Core Gameplay
+### 🕹️ Core Gameplay
 
 1. **Connect Dots** - Draw a path through 3+ adjacent dots of the same color
 2. **Clear the Board** - Meet level goals before running out of moves
 3. **Create Loops** - Connect back to start to clear ALL dots of that color
 4. **Strategic Planning** - Use special dots and limited moves wisely
 
-### Special Dot Types
+### 🔮  Special Dot Types
 
 | Type | Description |
 |------|-------------|
-| **Locked** | Cannot be selected until adjacent dots are cleared |
-| **Anchored** | Stays in place when dots above are cleared |
-| **Frozen** | Requires multiple clears to remove |
-| **Chained** | Connected to other dots, must be cleared together |
+| 🔒 **Locked** | Cannot be selected until adjacent dots are cleared |
+| ⚓ **Anchored** | Stays in place when dots above are cleared |
+| ❄️ **Frozen** | Requires multiple clears to remove |
+| ⛓️ **Chained** | Connected to other dots, must be cleared together |
 
-### Level Progression
+### 📊 Level Progression 🌱
 
-**Levels 1-5: Tutorial**
+**Levels 1-5: Tutorial** 🌱
 - 6x6 grid, 3-4 colors
 - 20-30 moves
 - Simple goals
 
-**Levels 6-10: Intermediate**
+**Levels 6-10: Intermediate** 🎯
 - Larger grids (6x7, 7x7)
 - 4 colors
 - Reduced moves (21-25)
 
-**Levels 11-15: Advanced**
+**Levels 11-15: Advanced** 🚀
 - 7x7 grid with obstacles
 - 5 colors
 - Strategic obstacle placement
 
-**Levels 16-20: Expert**
+**Levels 16-20: Expert** 💎
 - Locked dots introduced
 - Higher goals
 - Fewer moves
 
-**Levels 21-25: Master**
+**Levels 21-25: Master** 👑
 - Frozen dots
 - All 6 colors
 - Complex patterns
 
-**Levels 26+: Extreme**
+**Levels 26+: Extreme** 🔥
 - Mix of all mechanics
 - Variable grid sizes
 - Maximum challenge
 
 ---
 
-## Technical Stack
+## 🛠️ Technical Stack
 
-### Core Technologies
+### 💻 Core Technologies
 
 - **Kotlin** - 100% Kotlin codebase
 - **Jetpack Compose** - Modern declarative UI
@@ -371,7 +371,7 @@ com.example.mojidots/
 - **Room** - Local database for progress persistence
 - **Navigation Compose** - Type-safe navigation
 
-### Architecture Components
+### 🏛️ Architecture Components
 
 - **ViewModel** - UI state management
 - **StateFlow** - Reactive state observation
@@ -380,9 +380,9 @@ com.example.mojidots/
 
 ---
 
-## UI/UX Features
+## 🎨 UI/UX Features
 
-### Animations
+### ✨ Animations
 
 - **Dot Pulsing** - Subtle breathing effect on dots
 - **Connection Lines** - Smooth path drawing with gradient
@@ -390,14 +390,14 @@ com.example.mojidots/
 - **Starfield Background** - Animated parallax stars on menu
 - **Glow Effects** - Dynamic glowing on interactive elements
 
-### Visual Feedback
+### 👆 Visual Feedback
 
 - **Haptic Feedback** - Vibration on dot connection
 - **Score Popup** - Animated score display on moves
 - **Progress Bar** - Visual goal completion tracking
 - **Combo Counter** - Streak tracking for multiple clears
 
-### Responsive Design
+### 📱 Responsive Design
 
 - **Adaptive Grid** - Scales to different screen sizes
 - **Touch Optimization** - Large touch targets for easy gameplay
@@ -406,14 +406,4 @@ com.example.mojidots/
 
 ---
 
-## Project Stats
-
-- **Lines of Code**: ~5,000+
-- **Kotlin Files**: 50
-- **Features**: 3 (Game, Level, Menu)
-- **Use Cases**: 5
-- **Themes**: 6
-- **Levels**: 50+
-
----
 
